@@ -1,0 +1,12 @@
+# Ignore audio datasets and outputs
+clean_speech/
+mixed_output/
+*.mp3
+*.wav
+*.flac
+
+# Ignore heavy AI model weights
+*.pth
+
+# Ignore Python cache files
+__pycache__/
